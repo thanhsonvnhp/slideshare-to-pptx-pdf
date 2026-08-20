@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Lưu SlideShare ra PPTX & PDF</title>
+<style>
+  *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#f8fafc;color:#0f172a}
+  .wrap{width:320px;padding:16px}
+  h1{font-size:15px;margin:0 0 6px}
+  p{font-size:12px;color:#64748b;margin:0 0 12px;line-height:1.5}
+  .meta{font-size:12px;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;margin-bottom:12px;word-break:break-word}
+  .meta b{color:#0a2050}
+  .row{display:flex;gap:8px;margin-bottom:12px}
+  .row label{flex:1;display:flex;align-items:center;gap:6px;padding:9px 10px;border-radius:10px;border:1px solid #e2e8f0;background:#fff;font-size:12px;font-weight:600;cursor:pointer}
+  .row label.active{border-color:#0a2050;background:#eef2ff}
+  .row input{accent-color:#0a2050}
+  button{width:100%;padding:11px 14px;border-radius:999px;border:none;background:linear-gradient(135deg,#0a2050,#1a3a7a);color:#fff;font-weight:700;font-size:13px;cursor:pointer}
+  button:disabled{opacity:.6;cursor:wait}
+  button.secondary{background:#fff;color:#0a2050;border:1px solid #cbd5e1;margin-top:8px}
+  .hint{font-size:11px;color:#94a3b8;margin-top:10px;text-align:center}
+  .note{font-size:11px;color:#64748b;background:#fff;border:1px dashed #cbd5e1;border-radius:8px;padding:8px 10px;margin-top:10px;line-height:1.5}
+  .ok{color:#059669}.err{color:#dc2626}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Lưu SlideShare ra PPTX & PDF</h1>
+  <p>Lưu slide đang xem thành <b>PPTX</b> (sửa được) hoặc PDF để xem offline, dùng cá nhân.</p>
+  <div id="meta" class="meta">Đang kiểm tra trang…</div>
+  <div class="row" role="radiogroup" aria-label="Định dạng">
+    <label id="lab-pptx" class="active"><input type="radio" name="fmt" value="pptx" checked /> PPTX</label>
+    <label id="lab-pdf"><input type="radio" name="fmt" value="pdf" /> PDF</label>
+  </div>
+  <button id="dl">Lưu PPTX</button>
+  <button id="open" class="secondary" style="display:none">Mở ví dụ</button>
+  <p class="note">Tạo file từ những slide đang hiển thị trên trình duyệt. Mỗi slide là một ảnh — mở bằng PowerPoint/Google Slides để thêm ghi chú, hình, chữ đè lên. Với tài liệu có bản quyền, hãy chỉ dùng cá nhân và tôn trọng quyền tác giả.</p>
+  <p class="hint">Mở trang <code>slideshare.net/slideshow/…</code> rồi bấm Lưu. Nút nổi cũng hiện ở góc phải dưới trang.</p>
+  <p id="status" class="hint"></p>
+</div>
+<script src="popup.js"></script>
+</body>
+</html>

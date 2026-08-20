@@ -1,0 +1,3 @@
+Single Purpose: Save publicly visible SlideShare slides for offline and personal use. On slideshare.net/slideshow/*, compose the slides already rendered in the page into a PPTX or PDF on-device. No bypass of login/paywall — only what the browser can already see is saved. No bulk scraping, one presentation per user-initiated click.
+
+Host permissions justification: slideshare.net and image.slidesharecdn.com are required. The content script runs only on slideshow pages; the background service worker fetches slide images (already visible in the tab) to bypass page CORS and builds the file locally. No <all_urls>, no downloads, no history/cookies, no remote code, no data exfiltration. See privacy policy.
